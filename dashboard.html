@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electricity Theft Detection Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f6f8; }
+        h1 { color: #1a237e; }
+        table { border-collapse: collapse; width: 100%; background: white; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background-color: #1a237e; color: white; }
+    </style>
+</head>
+<body>
+    <h1>Smart Grid Electricity Theft Detection Dashboard</h1>
+    <p>Daily summary comparing transformer output against individual meter readings.</p>
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Transformer Sent</th>
+            <th>Meters Total</th>
+            <th>Missing Units</th>
+            <th>Status</th>
+            <th>Suspected Meter</th>
+        </tr>
+        
+        <tr style="background-color: #e8f5e9;">
+            <td>Day1</td>
+            <td>2500</td>
+            <td>2500</td>
+            <td>0</td>
+            <td>Normal</td>
+            <td>None</td>
+        </tr>
+        
+        <tr style="background-color: #e8f5e9;">
+            <td>Day2</td>
+            <td>2500</td>
+            <td>2500</td>
+            <td>0</td>
+            <td>Normal</td>
+            <td>None</td>
+        </tr>
+        
+        <tr style="background-color: #e8f5e9;">
+            <td>Day3</td>
+            <td>2500</td>
+            <td>2500</td>
+            <td>0</td>
+            <td>Normal</td>
+            <td>None</td>
+        </tr>
+        
+        <tr style="background-color: #ffebee; color: #b71c1c; font-weight: bold;">
+            <td>Day4</td>
+            <td>2500</td>
+            <td>2140</td>
+            <td>360</td>
+            <td>Theft Alert</td>
+            <td>Check meter_3 (50 units)</td>
+        </tr>
+        
+        <tr style="background-color: #ffebee; color: #b71c1c; font-weight: bold;">
+            <td>Day5</td>
+            <td>2500</td>
+            <td>2130</td>
+            <td>370</td>
+            <td>Theft Alert</td>
+            <td>Check meter_3 (40 units)</td>
+        </tr>
+        
+    </table>
+</body>
+</html>
